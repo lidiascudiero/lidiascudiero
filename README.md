@@ -29,6 +29,12 @@ Leveraging my background in **Cognitive Neuroscience**, I treat data as a dynami
 | **[NeuroPsy-Research Archive](https://github.com/lidiascudiero/neuropsy-research-archive)** | **Behavioral Data Modeling and Experimental Design.** Mapping clinical traits to cognitive and perceptual performance and body perception. | **PsyToolkit**, SPSS, Excel. <br> **Paradigms:** Posner Task, Memory Task, Shelf Task, ECR- 12, AST, STA-Y2,LCSQ, BDS | Engineered **automated scoring** for **clinical scales** and **biometrics**. Validated **"Healthy is Up"** metaphor via **spatial categorization and BMI correlations**. Mapped **attachment style-driven biases** in attention (Posner), memory (Old-New), and social interpretation (AST) |
 ---
 
+## Currently developing
+
+[![Fitness Analytics Project](https://img.shields.io/badge/FITNESS_ANALYTICS_PROJECT-2E8B57?style=for-the-badge&logo=python&logoColor=white)](https://lidiascudiero.github.io/project-fitness-analytics.html)
+
+---
+
 ##  Tech stack and libraries
 
 ### **Programming and core Data Science**
