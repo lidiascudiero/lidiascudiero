@@ -108,6 +108,9 @@ Leveraging my background in **Cognitive Neuroscience**, I treat data as a dynami
 - **MSc in Cognitive Neuroscience and Clinical Neuropsychology** | University of Campania
 
 ---
+### Additional Training
+
+- **Digital Brain Twins in Clinical Research – Fall/Winter School 2026** | Charité – Universitätsmedizin Berlin
 
 ## Let's keep in touch
 
