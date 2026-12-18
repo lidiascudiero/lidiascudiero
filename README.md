@@ -81,6 +81,7 @@ Leveraging my background in **Cognitive Neuroscience**, I treat data as a dynami
 ![Braindecode](https://img.shields.io/badge/Braindecode-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![PyLSL](https://img.shields.io/badge/PyLSL-005C94?style=for-the-badge&logo=python&logoColor=white)
 ![Lab Streaming Layer](https://img.shields.io/badge/LSL-black?style=for-the-badge&logo=google-chrome&logoColor=white)
+![The Virtual Brain](https://img.shields.io/badge/The_Virtual_Brain-7B2CBF?style=for-the-badge&logo=python&logoColor=white)
 
 ### **Visualization and Design**
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
