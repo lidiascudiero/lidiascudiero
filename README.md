@@ -12,6 +12,7 @@ Leveraging my background in **Cognitive Neuroscience**, I treat data as a dynami
 - **Pattern recognition:** Identifying hidden "rhythms" in noisy, high-volume datasets.
 - **Explainability (XAI):** Making complex models transparent and actionable for human stakeholders.
 - **End-to-end ML pipelines** From raw, noisy data preprocessing to modeling, tuning, explainability and interactive visualization
+- **Applied AI and prototyping:** Translating AI models and research concepts into functional prototypes, interactive demos, and practical applications.
 
 [![HOW DID I MOVE FROM NEUROSCIENCE TO AI?](https://img.shields.io/badge/HOW_DID_I_MOVE_FROM_NEUROSCIENCE_TO_AI%3F-6A5ACD?style=for-the-badge&logo=readme&logoColor=white)](https://lidiascudiero.github.io/research-journey.html)
 
